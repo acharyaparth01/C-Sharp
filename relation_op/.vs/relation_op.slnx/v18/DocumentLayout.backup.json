@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\parth\\c#\\relation_op\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4EB5FE-2EBF-48E9-AE6B-1DC99D53495A}|relation_op\\relation_op.csproj|c:\\parth\\c#\\relation_op\\relation_op\\operator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C4EB5FE-2EBF-48E9-AE6B-1DC99D53495A}|relation_op\\relation_op.csproj|solutionrelative:relation_op\\operator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4EB5FE-2EBF-48E9-AE6B-1DC99D53495A}|relation_op\\relation_op.csproj|c:\\parth\\c#\\relation_op\\relation_op\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C4EB5FE-2EBF-48E9-AE6B-1DC99D53495A}|relation_op\\relation_op.csproj|solutionrelative:relation_op\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "operator.cs",
+              "DocumentMoniker": "C:\\parth\\c#\\relation_op\\relation_op\\operator.cs",
+              "RelativeDocumentMoniker": "relation_op\\operator.cs",
+              "ToolTip": "C:\\parth\\c#\\relation_op\\relation_op\\operator.cs",
+              "RelativeToolTip": "relation_op\\operator.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwCEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T05:55:55.683Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\parth\\c#\\relation_op\\relation_op\\Program.cs",
+              "RelativeDocumentMoniker": "relation_op\\Program.cs",
+              "ToolTip": "C:\\parth\\c#\\relation_op\\relation_op\\Program.cs",
+              "RelativeToolTip": "relation_op\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T05:48:06.984Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
