@@ -1,7 +1,0 @@
-C:\parth\c#\demo\demo\bin\Debug\demo.exe.config
-C:\parth\c#\demo\demo\bin\Debug\demo.exe
-C:\parth\c#\demo\demo\bin\Debug\demo.pdb
-C:\parth\c#\demo\demo\obj\Debug\demo.csproj.AssemblyReference.cache
-C:\parth\c#\demo\demo\obj\Debug\demo.csproj.CoreCompileInputs.cache
-C:\parth\c#\demo\demo\obj\Debug\demo.exe
-C:\parth\c#\demo\demo\obj\Debug\demo.pdb
