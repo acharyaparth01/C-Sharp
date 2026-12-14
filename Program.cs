@@ -1,36 +1,66 @@
-﻿//program name is relation operator 
+﻿
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace relation_op
+namespace input_user
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            int a = 10;
-            int b = 25;
+            Console.Write("enter name:");
+            string name = Console.ReadLine();
 
-            Console.WriteLine(a==b);
-            Console.WriteLine(a<=b);
-            Console.WriteLine(a>=b);
-            Console.WriteLine(a<b);
-            Console.WriteLine(a>b);
-            Console.WriteLine(a!=b);
+            Console.Write("enter city:");
+            string city= Console.ReadLine();
 
-            Console.ReadKey();
+            Console.Write("enter age:");
+            int age=int.Parse(Console.ReadLine());
+
+            //int age=Convert.ToInt32(Console.ReadLine());
+
+            Console.Write("\nenter number one:");
+            int num1=Convert.ToInt32(Console.ReadLine());
+
+            Console.Write("enter number two:");
+            int num2=Convert.ToInt32(Console.ReadLine());
+
+            int add = num1 + num2;
+            int sub=num1 - num2;
+            int mul=num1 * num2;
+            int div=num1 / num2;
+
+            Console.WriteLine("\nname is " + name);
+            Console.WriteLine("city is " + city);
+            Console.WriteLine("age is " + age);
+            Console.WriteLine("\naddition is="+add);
+            Console.WriteLine("subtraction is="+sub);
+            Console.WriteLine("multiplication is="+mul);
+            Console.WriteLine("division="+div);
+            //Console.writeread();
+
         }
     }
 }
 /*
- output
+ * output
+ 
+enter name:parth
+enter city:rajkot
+enter age:21
 
- False
-True
-False
-True
-False
-True*/ 
+enter number one:2
+enter number two:2
+
+name is parth
+city is rajkot
+age is 21
+
+addition is=4
+subtraction is=0
+multiplication is=4
+division=1
+*/
