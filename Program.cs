@@ -1,4 +1,4 @@
-﻿
+﻿// input demo from user
 using System;
 using System.Collections.Generic;
 using System.Linq;
