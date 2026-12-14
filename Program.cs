@@ -1,4 +1,4 @@
-﻿//relation operator 
+﻿//program name is relation operator 
 using System;
 using System.Collections.Generic;
 using System.Linq;
